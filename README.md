@@ -37,7 +37,7 @@ Antes do código, passei mais de 3 anos no administrativo, entre financeiro, RH 
 |---|---|
 | [**Portfólio**](https://github.com/Dandacardoso/portfolio) · [ver no ar](https://devdandara.com) | Meu site em português e inglês, com cursores que montam a página na frente de quem visita |
 | [**Hermes Logística**](https://github.com/Dandacardoso/hermes-logistica) · [ver no ar](https://dandacardoso.github.io/hermes-logistica/) | Central de Operações da transportadora fictícia do PIM II. Fiquei com o projeto de rede |
-| [**Doutor Destino**](https://github.com/Dandacardoso/vingadores-doutor-destino) · [ver no ar](https://vingadores-doutor-destino.netlify.app) | Site de fã para a estreia de Vingadores: Doutor Destino, com contagem regressiva, trailer e maratona sem spoiler |
+| [**Doutor Destino**](https://github.com/Dandacardoso/vingadores-doutor-destino) · [ver no ar](https://vingadores-doutor-destino-fa.vercel.app) | Site de fã para a estreia de Vingadores: Doutor Destino, com contagem regressiva, trailer e maratona sem spoiler |
 | [**aiCare**](https://aicare.global) | Site institucional em três idiomas para a empresa onde trabalho |
 | **NEURA** · em andamento | Plataforma de estudos e carreira em TI com Next.js, TypeScript e Supabase (código privado) |
 
