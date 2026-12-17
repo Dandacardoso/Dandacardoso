@@ -7,7 +7,7 @@
 <br />
 
 <a href="https://devdandara.com"><img src="https://img.shields.io/badge/Portf%C3%B3lio-devdandara.com-7c5cff?style=for-the-badge&labelColor=0c0a15" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/dandara-c-b4a51a17b/"><img src="https://img.shields.io/badge/LinkedIn-Dandara%20Cardoso-5ee7ff?style=for-the-badge&logo=linkedin&logoColor=5ee7ff&labelColor=0c0a15" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/devdandara/"><img src="https://img.shields.io/badge/LinkedIn-Dandara%20Cardoso-5ee7ff?style=for-the-badge&logo=linkedin&logoColor=5ee7ff&labelColor=0c0a15" alt="LinkedIn" /></a>
 
 </div>
 
